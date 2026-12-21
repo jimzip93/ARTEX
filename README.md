@@ -4,11 +4,11 @@
 
 # ARTEX
 
-**Autonomous penetration testing that keeps its receipts.**
+**Autonomous, evidence-backed security testing that keeps its receipts.**
 
 
-Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
-and every finding stays bound to the assets and HTTP traffic that prove it.
+Self-hosted multi-agent security testing for authorised work. A planner explores, workers run real
+tools, and every finding stays bound to the assets and HTTP traffic that prove it.
 
 [![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)
 [![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)
@@ -25,8 +25,13 @@ and every finding stays bound to the assets and HTTP traffic that prove it.
 
 ---
 
-ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-a scanner: a planner splits a goal into intents, workers execute them with real tools, and the
+ARTEX is a self-hosted, LLM-driven security testing platform. Penetration testing is where it
+started, but the engine is general purpose: any authorised job that means exploring a target,
+running real tools and proving what you found fits the same loop. That includes attack-surface
+mapping, vulnerability verification and retesting, validating that a fix holds, purple-team
+exercises that check whether detections fire, and bug bounty work within scope.
+
+It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the
 results are written back into **two linked graphs**: one for what you know about the target, one
 for how the test is progressing. Every finding can carry the captured request and response that
 justify it, and every autonomous action passes through scope rules, approval gates and budgets.
@@ -1244,6 +1249,16 @@ Operational security properties:
 ## About this project
 
 This repository is the actively maintained community continuation of ARTEX, originally by [Autumn-27](https://github.com/Autumn-27). It diverges from the original with its own features and fixes, tracked in [CHANGELOG.md](CHANGELOG.md), under the same AGPL-3.0 license. The original repository is no longer public, so the link points to the author profile.
+
+### Maintenance intent
+
+This fork is maintained for **genuine, authorised cyber security work**: security teams testing
+their own estate, consultants working to a signed scope, defenders checking that their controls
+and detections hold up, and researchers inside published bug bounty and disclosure programmes.
+Changes are judged by whether they make that work more accurate, better evidenced or safer to run.
+That means scope enforcement, approval gates, audit trails and evidence quality come first.
+Features whose main value is evading detection, hiding activity from the owner of a target, or
+operating without authorisation will not be accepted.
 
 ---
 
