@@ -10,16 +10,10 @@
 Self-hosted multi-agent security testing for authorised work. A planner explores, workers run real
 tools, and every finding stays bound to the assets and HTTP traffic that prove it.
 
-[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)
-[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)
-[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)
-[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)
-[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)
+[![License](https://img.shields.io/github/license/jimzip93/ARTEX?color=6b34db)](LICENSE)
+[![Go](https://img.shields.io/github/go-mod/go-version/jimzip93/ARTEX?color=6b34db)](go.mod)
 
 [Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)
-
-[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)
 
 </div>
 
@@ -55,7 +49,7 @@ justify it, and every autonomous action passes through scope rules, approval gat
 ## Quick start
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 cp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)
 docker compose build artex artex-runner
@@ -387,13 +381,18 @@ worker remains confined to the intent it claimed.
 
 ## Installation
 
+> **Build from source.** This fork does not publish its own container images or release binaries
+> yet. References below to `ghcr.io/baarai/artex` and to GitHub Releases point at **upstream**
+> artefacts, which this fork has not built or reviewed. For anything beyond a throwaway lab, use
+> Option 1, Option 2's checkout build, or Option 4.
+
 > Requires **PostgreSQL**; exploration requires an **LLM** (`ANTHROPIC_API_KEY` or
 > `OPENAI_API_KEY`, also configurable in the UI).
 
 ### Option 1: one-click install script (recommended)
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 ./install.sh
 ```
@@ -414,7 +413,7 @@ first-run claim), or keep loopback and use a reverse proxy or SSH tunnel.
 Build from a checkout with Docker Compose:
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 cp .env.example .env            # set POSTGRES_PASSWORD, optionally ANTHROPIC_API_KEY
 docker compose build artex artex-runner
@@ -486,8 +485,8 @@ checkout build. It pins `0.7.1` unless `ARTEX_IMAGE_TAG` overrides it. Download 
 `.env.example` for the initial installation:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/BaaRai/ARTEX/main/docker-compose.ghcr.yml
-curl -fsSLO https://raw.githubusercontent.com/BaaRai/ARTEX/main/.env.example
+curl -fsSLO https://raw.githubusercontent.com/jimzip93/ARTEX/main/docker-compose.ghcr.yml
+curl -fsSLO https://raw.githubusercontent.com/jimzip93/ARTEX/main/.env.example
 cp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (openssl rand -hex 32)
 docker compose -f docker-compose.ghcr.yml --profile build-only pull
 # --profile build-only also pulls artex-worker and artex-egress-proxy. The runner
@@ -617,7 +616,7 @@ neither.
 
 ```bash
 sha256sum -c SHA256SUMS                           # add --ignore-missing if you downloaded only some zips
-gh attestation verify <zip> --repo BaaRai/ARTEX   # built by this repository's release workflow
+gh attestation verify <zip> --repo BaaRai/ARTEX   # upstream's release workflow, not this fork's
 ```
 
 ### Option 4: build the single binary from source
@@ -1248,7 +1247,12 @@ Operational security properties:
 
 ## About this project
 
-This repository is the actively maintained community continuation of ARTEX, originally by [Autumn-27](https://github.com/Autumn-27). It diverges from the original with its own features and fixes, tracked in [CHANGELOG.md](CHANGELOG.md), under the same AGPL-3.0 license. The original repository is no longer public, so the link points to the author profile.
+This is an independently maintained custom fork of ARTEX. It started from the community
+continuation at [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), itself a continuation of the
+original by [Autumn-27](https://github.com/Autumn-27). From here it takes its own direction, with
+its own releases, priorities and changes, and it is not affiliated with or supported by either
+upstream project. Upstream community channels (Discord, X) are not support channels for this fork.
+Original copyright and the AGPL-3.0 licence are retained as the licence requires.
 
 ### Maintenance intent
 
