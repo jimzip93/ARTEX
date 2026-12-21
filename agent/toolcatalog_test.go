@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	actool "github.com/Autumn-27/norma/tool"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 // TestBuiltinToolSeeds ensures the catalog builds from a nil-store ToolSet without

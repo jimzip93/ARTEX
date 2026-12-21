@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/db"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 // Platform operation tools (for the built-in Auto agent): create/edit skills,

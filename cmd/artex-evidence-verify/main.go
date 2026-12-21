@@ -17,11 +17,11 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
-	"github.com/Autumn-27/artex/internal/clihelp"
+	"github.com/jimzip93/artex/internal/clihelp"
 	"io"
 	"os"
 
-	"github.com/Autumn-27/artex/evidence/exportverify"
+	"github.com/jimzip93/artex/evidence/exportverify"
 )
 
 func main() {

@@ -1,7 +1,7 @@
 package telemetry
 
 import (
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/llm"
 	"go.opentelemetry.io/otel/attribute"
 )
 

@@ -28,7 +28,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/Autumn-27/artex/intercept"
+	"github.com/jimzip93/artex/intercept"
 	"golang.org/x/net/idna"
 )
 

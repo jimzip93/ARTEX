@@ -10,10 +10,10 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
-	"github.com/Autumn-27/artex/internal/clihelp"
+	"github.com/jimzip93/artex/internal/clihelp"
 	"os"
 
-	"github.com/Autumn-27/artex/android"
+	"github.com/jimzip93/artex/android"
 )
 
 func main() {

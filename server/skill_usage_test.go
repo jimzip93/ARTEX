@@ -11,9 +11,9 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/norma/skill"
+	"github.com/jimzip93/artex/norma/skill"
 
-	"github.com/Autumn-27/artex/db"
+	"github.com/jimzip93/artex/db"
 )
 
 type skillUsageCaptureDriver struct {

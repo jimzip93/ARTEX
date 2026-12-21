@@ -18,11 +18,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/guard"
-	"github.com/Autumn-27/artex/jepa"
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/guard"
+	"github.com/jimzip93/artex/jepa"
+	"github.com/jimzip93/artex/traffic"
 )
 
 const jepaTestToken = "world-model-test-token"

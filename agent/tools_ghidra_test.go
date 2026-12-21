@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	actool "github.com/Autumn-27/norma/tool"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 func ghidraToolSet(t *testing.T) *ToolSet {

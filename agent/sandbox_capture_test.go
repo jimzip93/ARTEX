@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/Autumn-27/artex/sandbox"
+	"github.com/jimzip93/artex/sandbox"
 )
 
 type captureRunner struct{ got []sandbox.ExecRequest }

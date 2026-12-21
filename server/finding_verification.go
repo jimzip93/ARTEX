@@ -13,10 +13,10 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/evidence"
 	"github.com/andybalholm/brotli"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/evidence"
 )
 
 // S1 receipt check. A finding is verified only when a proof/verification

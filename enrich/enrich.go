@@ -26,10 +26,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/egress"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/sandbox"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/egress"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/sandbox"
 
 	"github.com/miekg/dns"
 	"github.com/projectdiscovery/dnsx/libs/dnsx"

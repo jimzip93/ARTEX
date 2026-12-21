@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 // These use the real Planner and tool handlers with a scripted provider, and

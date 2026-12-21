@@ -3,8 +3,8 @@ package agent
 import (
 	"context"
 	"encoding/json"
-	"github.com/Autumn-27/artex/db"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/db"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 func compactPlanningContinuation(n *db.Node) map[string]any {

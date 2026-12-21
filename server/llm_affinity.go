@@ -3,8 +3,8 @@ package server
 import (
 	"strings"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/llmpolicy"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/llmpolicy"
 )
 
 // Pointers preserve omitted versus explicit settings, including legacy clients

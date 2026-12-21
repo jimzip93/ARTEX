@@ -31,7 +31,7 @@ script in the same pull request.
 ## Commands to record
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 cp .env.example .env
 # edit .env: POSTGRES_PASSWORD=change-me-please, and after ARTEX_RUNNER_TOKEN= paste what

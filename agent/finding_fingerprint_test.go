@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
+	"github.com/jimzip93/artex/db"
 )
 
 func TestFindingFingerprintDeterminismAndDistinctness(t *testing.T) {

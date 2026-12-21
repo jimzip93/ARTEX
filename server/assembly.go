@@ -10,12 +10,12 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/traffic"
-	"github.com/Autumn-27/norma/skill"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/norma/skill"
+	actool "github.com/jimzip93/artex/norma/tool"
+	"github.com/jimzip93/artex/traffic"
 )
 
 // mcpUntrustedNote is appended to every MCP tool description: a one-line

@@ -12,8 +12,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Autumn-27/norma/permission"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/norma/permission"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 const (

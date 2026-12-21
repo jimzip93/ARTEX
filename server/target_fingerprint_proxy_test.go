@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/sandbox"
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/sandbox"
+	"github.com/jimzip93/artex/traffic"
 )
 
 func TestFingerprintTransportUsesConfiguredProxy(t *testing.T) {

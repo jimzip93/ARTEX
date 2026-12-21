@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/noaadapter"
+	"github.com/jimzip93/artex/norma/agentcore"
+	"github.com/jimzip93/artex/norma/harness"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/noaadapter"
 )
 
 // A worker whose protected context exceeds a tiny NOA window ends with

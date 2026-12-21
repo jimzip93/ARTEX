@@ -5,10 +5,10 @@ import (
 	"encoding/json"
 	"log"
 
-	actool "github.com/Autumn-27/norma/tool"
+	actool "github.com/jimzip93/artex/norma/tool"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
 )
 
 type toolUsageRecorder interface {

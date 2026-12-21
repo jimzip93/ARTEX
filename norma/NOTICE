@@ -1,0 +1,12 @@
+Norma agent SDK, vendored into this repository
+
+Source: github.com/BaaRai/Norma v0.4.14 (module path github.com/Autumn-27/norma),
+originally by Autumn-27. Licensed under the Apache License, Version 2.0; see
+LICENSE in this directory.
+
+Modifications made in this repository (jimzip93/ARTEX):
+- 2026-12-21: imported in-tree as package github.com/jimzip93/artex/norma.
+  Import paths rewritten from github.com/Autumn-27/norma; examples/ and cmd/
+  omitted; go.mod/go.sum dropped (built as part of the ARTEX module);
+  sources reformatted with gofmt. Later changes are tracked in this
+  repository's git history.

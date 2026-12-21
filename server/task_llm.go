@@ -14,13 +14,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/llmpolicy"
-	"github.com/Autumn-27/artex/llmpool"
-	"github.com/Autumn-27/artex/llmrec"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/transcript"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/llmpolicy"
+	"github.com/jimzip93/artex/llmpool"
+	"github.com/jimzip93/artex/llmrec"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/transcript"
 )
 
 type taskAgentBundle struct {

@@ -6,8 +6,8 @@ import (
 	"iter"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 type failingProvider struct{ err error }

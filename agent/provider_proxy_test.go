@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 // Proxy validation errors from NewProvider / quotaAwareHTTPClient are returned

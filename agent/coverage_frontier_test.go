@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/norma/harness"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/norma/harness"
 )
 
 func TestCoverageModeGatesGoalMetAndProveGoal(t *testing.T) {

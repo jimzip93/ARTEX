@@ -12,12 +12,12 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/guard"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/llmrec"
-	"github.com/Autumn-27/artex/sandbox"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/guard"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/llmrec"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/sandbox"
 )
 
 // judgeWorkerLane is the usage-ledger "worker" label for intercept fallback-judge

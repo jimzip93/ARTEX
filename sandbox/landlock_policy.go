@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/Autumn-27/artex/landlock"
+	"github.com/jimzip93/artex/landlock"
 )
 
 // Landlock policy modes handed to artex-exec-wrap by the runner.

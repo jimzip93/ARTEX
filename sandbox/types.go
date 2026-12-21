@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/Autumn-27/artex/landlock"
+	"github.com/jimzip93/artex/landlock"
 )
 
 // Pinned environment variables, defaults, limits, and labels from CONTRACT.md.

@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/Autumn-27/artex/telemetry"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/telemetry"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"

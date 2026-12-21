@@ -7,11 +7,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/guard"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/guard"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/tool"
 )
 
 // Real PostgreSQL + SDK hooks: Worker reviews receive the current call only.

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/norma/tool"
 )
 
 const normaRipgrepChildEnv = "ARTEX_TEST_NORMA_RIPGREP_CHILD"

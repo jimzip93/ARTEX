@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	actool "github.com/Autumn-27/norma/tool"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 func TestTrafficSurfaceAggregatesRoutesAndOmitsValues(t *testing.T) {

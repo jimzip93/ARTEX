@@ -19,9 +19,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/norma/llm"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/norma/llm"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 func readRecordedPIDs(path string) []int {
