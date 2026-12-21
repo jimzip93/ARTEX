@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/ghidra"
-	acperm "github.com/Autumn-27/norma/permission"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/ghidra"
+	acperm "github.com/jimzip93/artex/norma/permission"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 // Ghidra tools. The sidecar (ghidra-headless-rest) is optional: ARTEX_GHIDRA_URL

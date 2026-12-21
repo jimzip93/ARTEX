@@ -29,12 +29,12 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/notify"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/skill"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/skill"
+	"github.com/jimzip93/artex/notify"
 )
 
 // validSkillName checks the agentskills.io name constraints, widened so a skill can

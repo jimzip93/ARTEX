@@ -6,9 +6,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/artex/egress"
-	"github.com/Autumn-27/artex/intercept"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/egress"
+	"github.com/jimzip93/artex/intercept"
+	actool "github.com/jimzip93/artex/norma/tool"
 )
 
 // pinNoiseOff runs t with the off noise profile, whatever ARTEX_NOISE_PROFILE says.

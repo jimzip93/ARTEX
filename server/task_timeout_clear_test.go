@@ -16,10 +16,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/norma/llm"
 	"github.com/jackc/pgx/v5"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 const timeoutRemovedActivitySummary = "Task time limit removed (task is now unlimited)"

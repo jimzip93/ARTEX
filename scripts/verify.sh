@@ -113,7 +113,7 @@ if want_go; then
     local out
     # Check the files contributors can still edit, including new untracked
     # files. Batch paths for Git Bash's command-line limit.
-    out=$(git ls-files -z --cached --others --exclude-standard -- '*.go' \
+    out=$(git ls-files -z --cached --others --exclude-standard -- '*.go' ':!vendor' \
       | existing_go_files | xargs -0 -n 100 gofmt -l --) || return "$?"
     if [ -n "$out" ]; then
       printf 'gofmt required:\n%s\n' "$out"
@@ -124,6 +124,8 @@ if want_go; then
   run_step "gofmt" check_gofmt
   run_step "go mod tidy -diff" go mod tidy -diff
   run_step "go mod verify" go mod verify
+  run_step "go mod vendor" go mod vendor
+  run_step "vendor/ up to date" git diff --exit-code -- vendor/
   run_step "go build" go build ./...
   run_step "go vet" go vet ./...
   run_step "go test -p 1" go test -p 1 ./...

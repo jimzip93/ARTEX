@@ -30,8 +30,8 @@ RUN --mount=type=cache,target=/src/web/.next/cache npm run build:static
 # stage runs on the build platform and cross-compiles to $TARGETARCH without QEMU.
 FROM --platform=$BUILDPLATFORM golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff AS build
 WORKDIR /src
-COPY go.mod go.sum ./
-RUN go mod download
+# Go modules are vendored in-tree (vendor/): no module download at build time.
+ENV GOFLAGS=-mod=vendor GOPROXY=off GOSUMDB=off
 COPY . .
 # Reuse the frontend built above; build.sh skips its own frontend step.
 COPY --from=web /src/web/out ./server/webui/dist

@@ -9,13 +9,13 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/guard"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/sandbox"
-	"github.com/Autumn-27/norma/llm"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/guard"
+	"github.com/jimzip93/artex/intercept"
+	"github.com/jimzip93/artex/norma/llm"
+	actool "github.com/jimzip93/artex/norma/tool"
+	"github.com/jimzip93/artex/sandbox"
 )
 
 func TestRuntimeScriptTargetsThroughCustomHandlers(t *testing.T) {

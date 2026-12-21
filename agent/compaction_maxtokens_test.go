@@ -9,7 +9,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 // Regression for #1413: the compaction summary's output cap follows a larger

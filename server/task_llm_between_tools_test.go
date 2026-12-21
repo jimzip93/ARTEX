@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/llmpolicy"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/llmpolicy"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 // betweenToolsCompatProvider makes the first (uncorrected) request of every

@@ -13,8 +13,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
 	"github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 func TestBedrockGatewayCompleteAndStream(t *testing.T) {

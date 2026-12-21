@@ -10,10 +10,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/sandbox"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/intercept"
+	actool "github.com/jimzip93/artex/norma/tool"
+	"github.com/jimzip93/artex/sandbox"
 )
 
 // NetworkAccessRuleReader loads current block rules for a declaration, without DNS.

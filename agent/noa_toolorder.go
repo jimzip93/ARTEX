@@ -4,10 +4,10 @@ import (
 	"context"
 	"strings"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/noa"
+	"github.com/jimzip93/artex/norma/agentcore"
+	"github.com/jimzip93/artex/norma/harness"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/noa"
 )
 
 // noaCompactor preserves NOA's context view and repairs the projected message

@@ -30,7 +30,10 @@ RUN set -eux; \
     find /tmp/ffuf/x -type f -name ffuf -exec install -m 0755 {} /out/ffuf \; ; \
     [ -x /out/ffuf ] || { echo "ffuf not found in ${asset}" >&2; exit 1; }; \
     rm -rf /tmp/ffuf
+# Go modules are vendored in-tree (vendor/): no module download at build time.
+ENV GOFLAGS=-mod=vendor GOPROXY=off GOSUMDB=off
 COPY go.mod go.sum ./
+COPY vendor/ ./vendor/
 COPY landlock/ ./landlock/
 COPY sandbox/ ./sandbox/
 COPY internal/managementnet/ ./internal/managementnet/

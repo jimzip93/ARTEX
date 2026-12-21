@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
 )
 
 // Gate on: the tool's own proxy is a target. An approved target URL does not

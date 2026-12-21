@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/llmrec"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/llmrec"
 )
 
 // Hierarchical run budgets (agent/budget.go), off unless an ARTEX_*_BUDGET_* env

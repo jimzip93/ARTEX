@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 func TestOpenAIContentCompatTransportNonStreaming(t *testing.T) {

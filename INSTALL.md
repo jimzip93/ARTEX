@@ -29,7 +29,7 @@ add it later in the UI.
 ## Option 1: one-click script, recommended
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 ./install.sh
 ```
@@ -47,7 +47,7 @@ docker compose logs artex | grep "Setup token"
 ## Option 2: Docker Compose manual
 
 ```bash
-git clone https://github.com/BaaRai/ARTEX.git
+git clone https://github.com/jimzip93/ARTEX.git
 cd ARTEX
 cp .env.example .env            # set POSTGRES_PASSWORD, optionally an LLM key
 # set ARTEX_RUNNER_TOKEN too: Compose refuses to start while it is empty
@@ -218,7 +218,7 @@ does not reset an existing password.
 
 ### The GHCR image cannot be pulled
 
-`ghcr.io/baarai/artex:0.7.1` pulls without GHCR credentials. A `denied` error means the tag is
+`ghcr.io/jimzip93/artex:0.7.1` pulls without GHCR credentials. A `denied` error means the tag is
 misspelled or predates the first publish: set `ARTEX_IMAGE_TAG` to a published tag (`0.7.1` or
 `latest`), or use the checkout build in [Option 2](#option-2-docker-compose-manual).
 

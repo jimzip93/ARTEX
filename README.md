@@ -76,7 +76,7 @@ docker compose logs artex | grep "Setup token"
 > [Docker Desktop on Windows and macOS](#docker-desktop-on-windows-and-macos).
 
 > Multi-arch release images (`linux/amd64`, `linux/arm64`) are published to GitHub Container
-> Registry at `ghcr.io/baarai/artex`; `0.7.1` and later pull anonymously. For pulling the
+> Registry at `ghcr.io/jimzip93/artex`; `0.7.1` and later pull anonymously. For pulling the
 > prebuilt image and all other installation paths (script, binaries, source, release archives),
 > see [Installation](#installation).
 
@@ -381,10 +381,10 @@ worker remains confined to the intent it claimed.
 
 ## Installation
 
-> **Build from source.** This fork does not publish its own container images or release binaries
-> yet. References below to `ghcr.io/baarai/artex` and to GitHub Releases point at **upstream**
-> artefacts, which this fork has not built or reviewed. For anything beyond a throwaway lab, use
-> Option 1, Option 2's checkout build, or Option 4.
+> **Build from source.** Container images and release archives are published by this repository's
+> own release workflow (`ghcr.io/jimzip93/*`, [Releases](https://github.com/jimzip93/ARTEX/releases)).
+> Until the first release from this fork is tagged, those do not exist yet: use Option 1,
+> Option 2's checkout build, or Option 4.
 
 > Requires **PostgreSQL**; exploration requires an **LLM** (`ANTHROPIC_API_KEY` or
 > `OPENAI_API_KEY`, also configurable in the UI).
@@ -444,7 +444,7 @@ Set the `ARTEX_PG_*` variables below. The example uses Docker Desktop's
 the reachable hostname of your database server.
 
 ```bash
-docker pull ghcr.io/baarai/artex:latest
+docker pull ghcr.io/jimzip93/artex:latest
 
 mkdir -p data keys
 docker run -d --name artex \
@@ -460,7 +460,7 @@ docker run -d --name artex \
   -e ARTEX_JWT_KEY_DIR=/app/keys \
   -v "$PWD/data:/app/data" \
   -v "$PWD/keys:/app/keys" \
-  ghcr.io/baarai/artex:latest
+  ghcr.io/jimzip93/artex:latest
 # → http://localhost:8787  (docker logs artex | grep "Setup token")
 ```
 
@@ -596,7 +596,7 @@ trust boundary, tool list, resource use and troubleshooting.
 
 ### Option 3: prebuilt binaries (Releases)
 
-Download the zip for your platform from [Releases](https://github.com/BaaRai/ARTEX/releases). It
+Download the zip for your platform from [Releases](https://github.com/jimzip93/ARTEX/releases). It
 contains `artex`, `start.sh` (`start.bat` on Windows), `skills/` and `config.example.json`:
 
 ```bash
@@ -616,7 +616,7 @@ neither.
 
 ```bash
 sha256sum -c SHA256SUMS                           # add --ignore-missing if you downloaded only some zips
-gh attestation verify <zip> --repo BaaRai/ARTEX   # upstream's release workflow, not this fork's
+gh attestation verify <zip> --repo jimzip93/ARTEX   # built by this repository's release workflow
 ```
 
 ### Option 4: build the single binary from source
@@ -862,7 +862,7 @@ service, the `depends_on` block, and the `pgdata` volume from `docker-compose.ym
 ```yaml
 services:
   artex:
-    image: ghcr.io/baarai/artex:latest
+    image: ghcr.io/jimzip93/artex:latest
     security_opt:
       - "no-new-privileges:true"
     environment:
@@ -1107,8 +1107,8 @@ The `--profile build-only` build keeps the per-task sandbox images current with 
 same as `./update.sh` does; without it a pull that changed `Dockerfile.worker` or
 `Dockerfile.egress-proxy` would leave the running stack on the old images (#900).
 
-If running the prebuilt `ghcr.io/baarai/artex` container directly, pull the new tag (`docker pull
-ghcr.io/baarai/artex:latest` or a pinned `:v<version>`) and recreate the container with the same
+If running the prebuilt `ghcr.io/jimzip93/artex` container directly, pull the new tag (`docker pull
+ghcr.io/jimzip93/artex:latest` or a pinned `:v<version>`) and recreate the container with the same
 `/app/data` and `/app/keys` mounts. If you run the prebuilt Compose stack, the update is:
 
 ```bash
@@ -1157,7 +1157,7 @@ CGO_ENABLED=0 go build -tags embedui -o artex ./cmd/artex
 
 ARTEX is an **LLM multi-agent-driven autonomous penetration testing system**: a Go monolithic
 backend (with the Next.js UI embedded) + PostgreSQL. Agent capabilities come from the
-[`norma`](https://github.com/Autumn-27/norma) SDK (`agentcore` / `tool` / `permission` / `harness` /
+[`norma`](norma/) SDK (vendored in-tree) (`agentcore` / `tool` / `permission` / `harness` /
 `memory` / `transcript`). At its core is the **dual-graph architecture**, plus two autonomy
 mechanisms: **process-level information exchange between workers** and the **planner's multi-round
 shared todolist**.
@@ -1248,7 +1248,7 @@ Operational security properties:
 ## About this project
 
 This is an independently maintained custom fork of ARTEX. It started from the community
-continuation at [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), itself a continuation of the
+continuation published as BaaRai/ARTEX, itself a continuation of the
 original by [Autumn-27](https://github.com/Autumn-27). From here it takes its own direction, with
 its own releases, priorities and changes, and it is not affiliated with or supported by either
 upstream project. Upstream community channels (Discord, X) are not support channels for this fork.

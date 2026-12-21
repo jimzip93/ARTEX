@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/internal/managementnet"
+	"github.com/jimzip93/artex/internal/managementnet"
 	"github.com/miekg/dns"
 )
 

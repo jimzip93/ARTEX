@@ -17,10 +17,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/Autumn-27/artex/llmpolicy"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/transcript"
 	"github.com/google/uuid"
+	"github.com/jimzip93/artex/llmpolicy"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/transcript"
 )
 
 type affinityBudgetKey struct{}

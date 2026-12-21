@@ -15,8 +15,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/Autumn-27/artex/landlock"
-	"github.com/Autumn-27/artex/sandbox"
+	"github.com/jimzip93/artex/landlock"
+	"github.com/jimzip93/artex/sandbox"
 )
 
 var version = "dev"

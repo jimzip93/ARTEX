@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/norma/compaction"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/norma/compaction"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 type Exchange struct {

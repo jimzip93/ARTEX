@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/jimzip93/artex/db"
 )
 
 func postureGET(s *Server, token string) *httptest.ResponseRecorder {

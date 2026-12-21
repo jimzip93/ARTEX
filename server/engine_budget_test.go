@@ -10,10 +10,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	pgdb "github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/llmrec"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/jimzip93/artex/agent"
+	pgdb "github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/llmrec"
+	"github.com/jimzip93/artex/norma/llm"
 )
 
 func testBudgetLedger(t *testing.T, e *Engine, id string) *agent.BudgetLedger {

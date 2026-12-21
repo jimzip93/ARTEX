@@ -8,11 +8,11 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/norma/skill"
-	actool "github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/norma/skill"
+	actool "github.com/jimzip93/artex/norma/tool"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
+	"github.com/jimzip93/artex/agent"
+	"github.com/jimzip93/artex/db"
 )
 
 // maxLedgerSkillName caps the skill name stored for a MISS — that string comes

@@ -6,14 +6,14 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
-	"github.com/Autumn-27/artex/internal/clihelp"
+	"github.com/jimzip93/artex/internal/clihelp"
 	"log"
 	"log/slog"
 	"os"
 	"path/filepath"
 	"time"
 
-	"github.com/Autumn-27/artex/archivestore"
+	"github.com/jimzip93/artex/archivestore"
 )
 
 func main() {

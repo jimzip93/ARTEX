@@ -11,9 +11,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/transcript"
+	"github.com/jimzip93/artex/db"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/transcript"
 )
 
 // sessionProbe is a provider that answers every call with one text turn and

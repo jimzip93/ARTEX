@@ -9,12 +9,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/noa"
-	"github.com/Autumn-27/norma/noaadapter"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/jimzip93/artex/norma/agentcore"
+	"github.com/jimzip93/artex/norma/harness"
+	"github.com/jimzip93/artex/norma/llm"
+	"github.com/jimzip93/artex/norma/noa"
+	"github.com/jimzip93/artex/norma/noaadapter"
+	"github.com/jimzip93/artex/norma/tool"
 )
 
 func brokenNoaProjection() []llm.Message {
