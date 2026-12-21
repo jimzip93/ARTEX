@@ -112,7 +112,7 @@ jobs:
           go mod verify
           # Dependencies are vendored in-tree; vendor/ must match go.mod exactly.
           go mod vendor
-          git diff --exit-code -- vendor/ || { echo 'vendor/ is out of date: run go mod vendor'; exit 1; }
+          if [ -n "$(git status --porcelain --ignored -- vendor/)" ]; then git status --porcelain --ignored -- vendor/; echo 'vendor/ is out of date: run go mod vendor'; exit 1; fi
       - run: go build ./...
       - name: cross-compile the release targets
         # release.yml builds darwin and windows binaries. A Linux-only build left
